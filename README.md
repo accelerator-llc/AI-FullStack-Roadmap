@@ -1,11 +1,11 @@
 # 🤖 AI 全栈学习资源路线图
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-completed-brightgreen?style=flat-square" alt="Status: Completed">
+  <a href="https://github.com/accelerator-llc/AI-FullStack-Roadmap/stargazers"><img src="https://img.shields.io/github/stars/accelerator-llc/AI-FullStack-Roadmap?style=flat-square&color=yellow" alt="GitHub Stars"></a>
+  <a href="https://github.com/accelerator-llc/AI-FullStack-Roadmap"><img src="https://img.shields.io/github/last-commit/accelerator-llc/AI-FullStack-Roadmap?style=flat-square&color=lightgrey" alt="Last Commit"></a>
   <img src="https://img.shields.io/badge/resources-~370-blue?style=flat-square" alt="Resources: ~370">
   <img src="https://img.shields.io/badge/domains-12-orange?style=flat-square" alt="Domains: 12">
-  <img src="https://img.shields.io/badge/last%20update-2026--06--03-lightgrey?style=flat-square" alt="Last Update: 2026-06-03">
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License: MIT">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License: MIT"></a>
 </p>
 
 <p align="center">
